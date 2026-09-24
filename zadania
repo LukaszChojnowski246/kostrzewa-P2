@@ -1,0 +1,80 @@
+ <?php
+//  zad 1
+
+// class Person {
+//     public $name;
+//     public $age;
+
+//     public function __construct($name, $age) {
+//         $this->name = $name ;
+//         $this->age = $age ;
+//     }
+
+//     public function greet($name, $age) {
+//         echo "<br>";
+//         return "$name i $age";
+//     }
+
+
+
+// } 
+
+// $person = new Person("cos", 2210);
+// echo $person->name; 
+// echo $person-> greet("cosiek", 2223);
+
+
+
+
+// zad 2
+
+// class Circle {
+//     public function area($a, $b){
+//         return $a * $b ** 2;
+//     }
+
+//     }
+
+//     $cal = new Circle();
+//     echo $cal->area(3,7);
+
+// zad 3
+// class Person {
+//         public $age;
+
+
+//         public function setAge($age){
+//             return  $age  ;
+//         }
+    
+// }
+
+// $wiek = new Person;
+// echo $wiek->setAge(32);
+// zad 4
+
+// class Person{
+//     public $age;
+
+
+//     public function isAdult($age) {
+//         if($age >= 18)
+//         return TRUE;
+//         elseif($age < 18)
+//         return FALSE;
+//     }
+// }
+
+// $wiek = new Person;
+// echo $wiek->isAdult(19);
+// zad 5
+
+class Calculator{
+    public static function square($x){
+        return $x * $x;
+    }
+}
+
+echo Calculator::square(4);
+
+
