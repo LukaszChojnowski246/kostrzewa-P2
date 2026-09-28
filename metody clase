@@ -1,0 +1,53 @@
+<?php
+class Employee {
+    private $salary;
+    protected $password;
+    public $name;
+
+    public function __construct($name, $password) {
+        $this->name = $name;
+        $this->password = $password;
+        $this->salary = 231251234124;
+    }
+
+    public function getsalary() {
+        return $this->salary;
+    }
+
+    public function setPassword($password) {
+
+        $this->password = $password;
+    }
+    public function setgender($gender) {
+        $this->gender = $gender;
+    }
+}
+//  metoda private chroni lepiej  ponieważ public pokazuje dane a private  te dane zataja
+
+// private jest specjalny modyfikatorem ktory jest zaprojektowany aby chronic dane
+
+class Human {
+    public $name;
+    private $gender;
+    public $age;
+    public $nationality;
+
+    public function __construct($name, $nationality ) {
+        $this->name = $name;
+        $this->age  = 0;
+        $this->nationality = $nationality;
+    }
+
+    public function getGender() {
+        return $this->gender;
+    }
+
+
+}
+
+$human = new Human("cos", "M", "PL");
+echo $human->name;
+echo $human->nationality;
+echo $human->getGender();
+
+    
