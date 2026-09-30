@@ -1,0 +1,44 @@
+<?php
+class Placowka {
+    public $adres;
+    public $rok_utworzenia;
+    private $dane_zalozyciela;
+    private $haslo_do_routera;
+
+    public  function __construct($adres, $rok_utworzenia, $dane_zalozyciela, $haslo_do_routera) {
+
+        $this->adres = $adres;
+        $this->rok_utworzenia = $rok_utworzenia;
+        $this->dane_zalozyciela = $dane_zalozyciela;
+        $this->haslo_do_routera = $haslo_do_routera;
+        }
+    
+
+    public function setdane_zalozyciela() {
+        $this->dane_zalozyciela = "janpawel2";
+    }
+
+    public function sethaslo_do_routera() {
+        $this->haslo_do_routera = "2137";
+    }
+    
+    public function getdane_zalozyciela() {
+        return $this->dane_zalozyciel;
+    }
+
+    public function gethaslo_do_routera($login ) {
+        if ($login == "Admin") {
+            return $this->haslo_do_routera;
+        } else {
+            return "Brak dostepu";
+        }
+    }
+
+
+
+}
+
+$placowka = new Placowka("cos", "1939");
+echo $placowka =adres;
+echo $placowka =rok_utworzenia;
+echo $placowka =getdane_zalozyciel();
