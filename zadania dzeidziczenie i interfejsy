@@ -1,0 +1,41 @@
+<?php
+// class Vehicle {
+//     public $name;
+
+    
+
+//     public function move() {
+//         return "brum brum";
+//     }
+// }
+
+
+// class Car extends Vehicle {
+
+//     public function __construct($name) {
+//         $this->name = $name;
+//     }
+
+//     public function move() {
+//         return "wrum wrum";
+//     }
+// $car = new Car("audi");
+// echo $car->name;
+// echo $car->move();
+
+
+// }
+
+// class Truck extends Vehicle {
+    
+// }
+
+interface Renderable {
+    public function render();
+}
+
+class HtmlElement implements Renderable {
+    
+}
+
+
